@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Filmes - Consultar filmes</title>
+    <link rel="stylesheet" href="css/modern-normalize.css">
+    <link rel="stylesheet" href="css/variaveis.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/crud.css">
+</head>
+
+<body>
+    <site-header></site-header>
+    <site-nav ativo="filmes-consultar.html"></site-nav>
+    <main>
+        <section class="panel">
+            <h2>Consultar filmes</h2>
+            <p id="mensagem" class="mensagem" role="status"></p>
+            <form id="busca" class="busca" role="search">
+                <div class="form-group">
+                    <label for="termo">Buscar pelo título:</label>
+                    <input type="search" id="termo" name="termo" maxlength="100">
+                </div>
+                <button type="submit" class="btn">Buscar</button>
+                <button type="button" id="limpar" class="btn secundario">Limpar</button>
+            </form>
+            <div id="lista" class="lista"></div>
+        </section>
+    </main>
+    <site-footer></site-footer>
+
+    <script src="js/layout.js"></script>
+    <script type="module" src="js/crud/consultar.js"></script>
+</body>
+
+</html>
